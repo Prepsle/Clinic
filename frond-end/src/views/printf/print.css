@@ -1,0 +1,25 @@
+@page {
+    size: A4;
+    margin: 20mm;
+}
+
+@media print {
+    body {
+        background: white;
+    }
+
+    .receipt-a4 {
+        width: 100%;
+        color: black;
+        font-family: "Times New Roman", serif;
+    }
+
+    table {
+        page-break-inside: auto;
+    }
+
+    tr {
+        page-break-inside: avoid;
+        page-break-after: auto;
+    }
+}
